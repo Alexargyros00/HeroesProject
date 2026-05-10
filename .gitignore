@@ -1,0 +1,49 @@
+
+# Python bytecode and import caches
+__pycache__/
+*.py[cod]
+
+# uv / virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment config and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database created by config.py / db.py
+database.db
+database.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+
+# Generated API screenshots from local testing
+screenshots/
+feature_app_improvements.txt
+
+# Logs and local runtime output
+*.log
+logs/
+
+# Test, coverage, and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
